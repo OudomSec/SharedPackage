@@ -30,7 +30,7 @@ public struct OutlinedTextFieldStyle: TextFieldStyle {
         .background(
             RoundedRectangle(cornerRadius: 12, style: .continuous)
                 .stroke(
-                    Color(.primaryApp).opacity(0.8),
+                    Color(.white).opacity(0.8),
                     lineWidth: 1
                 )
         )
